@@ -1,5 +1,10 @@
-# 💫 About Me:
-i' am currently working on my python project<br> i m currently learning python<br>BCA graduate student<br>
+# 💫 About Me
+-currently working as a python Developer AI intern
+-at Innovapath IT solutions
+-Currently learning python ,AI, and software development
+-BCA graduate student
+-passionate about python , AI , and web development
+and open source  <br>
 
 
 ## 🌐 Socials:
